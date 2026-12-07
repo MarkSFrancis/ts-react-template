@@ -36,7 +36,7 @@
     "jsdom": "^31.0.1",
     "lint-staged": "^17.6.3",
     "playwright": "^1.65.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",
